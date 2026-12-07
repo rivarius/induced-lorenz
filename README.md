@@ -1,17 +1,11 @@
 # Induced Lorenz systems
 
-Research programme on equilibrium induction in Lorenz vector fields, focusing on invariant geometry, stability, bifurcations, multistability and reproducible numerical experiments.
+Analytical and numerical studies of equilibrium induction in Lorenz vector fields, with emphasis on invariant geometry, stability, bifurcations and basins of attraction.
 
-## Research modules
+## Studies
 
-- [F33](F33/README.md): affine induction in the third component; numerical and symbolic companion to *Dynamical Consequences of Equilibrium Induction in the Lorenz System* (manuscript revision v18, IJMPC target).
+| Manuscript | Directory |
+| --- | --- |
+| Dynamical Consequences of Equilibrium Induction in the Lorenz System | [renato](renato/) |
 
-Further systems will be added as their research campaigns mature. This is a private pre-submission research repository. Publication status and licensing will be agreed with the coauthors.
-
-## Reproducibility
-
-Each module will maintain its own source code, archived data, numerical protocols, figure-generation scripts and validation notes. Archived results and independently recomputed results must be distinguished. Finite-time numerical evidence is not a proof of asymptotic dynamics.
-
-## Current status
-
-The F33 documentation is being staged first. The complete numerical archive is not yet committed.
+The repository accompanies ongoing research on induced Lorenz systems. Numerical data and computational methods are organized by study.
