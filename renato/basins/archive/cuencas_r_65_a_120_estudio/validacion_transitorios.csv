@@ -1,0 +1,5 @@
+r,integrador,condiciones,resultado
+80,RK4 t=1200,60 condiciones de clase 3 a t=400,60/60 continuaron oscilatorias
+80.1,RK4 t=1200,60 condiciones de clase 3 a t=400,60/60 convergieron a C±
+80.06,DOP853 t=1000,"(1,1,1)","oscilación persistente en [950,1000]"
+80.08,DOP853 t=1000,"(1,1,1)",converge a C±

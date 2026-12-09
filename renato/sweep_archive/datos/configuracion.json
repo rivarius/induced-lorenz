@@ -1,0 +1,19 @@
+{
+  "sigma": 10,
+  "b": 0.1,
+  "h": 1,
+  "r_min": 0,
+  "r_max": 100,
+  "dr": 0.02,
+  "dt": 0.001,
+  "t_trans": 600,
+  "t_obs": 150,
+  "t_int": 750,
+  "t_align": 150,
+  "tau_ren": 1,
+  "tol_eq": 1e-06,
+  "t_confirm_eq": 30,
+  "umbral_diferencia_extremo": 1e-11,
+  "ci2_por_simetria": true,
+  "metodo": "RK4"
+}

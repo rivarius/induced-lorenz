@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "archive_verification": "passed",
+  "compiled_cpp_programs": 7,
+  "hopf_numeric_symbolic": "passed",
+  "figure_2_3_4_regeneration": "passed",
+  "supplementary_figure_regeneration": "passed",
+  "reintegrated_cycles": 9,
+  "max_closure_residual": 2.9274360713316128e-12,
+  "stable_trace_rows_matched": 486,
+  "section_cycle_rows_matched": 6,
+  "independent_basin_smoke": {
+    "r": 15,
+    "stride": 40,
+    "dt": 0.004,
+    "horizon": 400,
+    "classes": {
+      "0": 10,
+      "1": 62,
+      "2": 58
+    }
+  },
+  "full_sweep_rerun": false,
+  "full_capture_ensemble_rerun": false,
+  "historical_basin_grid_rerun": false,
+  "full_continuation_rerun": false
+}
