@@ -1,0 +1,51 @@
+FIGURA 8(c) — r=60 — REFINAMIENTO LOCAL DE LA CUENCA DE x~_2
+
+Sistema:
+   x' = 10(y-x)
+   y' = 60*x-y-x*z
+   z' = (z+1)*(x*y-0.1*z)
+
+Sección: (x0,y0,z0)=(u,u,v).
+Dominio completo: u in [-8,8]; v in [-5,120].
+
+La figura combina:
+  (a) Malla base, 320 x 420, en el dominio completo.
+  (b) 280 x 400 condiciones iniciales NUEVAS e integradas con RK4
+      para 1.0 <= u <= 4.1 y 40 <= v <= 82.
+  (c) Reconstrucción exacta de la rama izquierda por la simetría
+      (x,y,z)->(-x,-y,z). Se intercambian las clases C+ y C-.
+
+No se recalcula el resto del dominio. Fuera de las dos regiones locales se
+conserva la clasificación original (320 x 420), de modo que la figura es
+un mapa compuesto y NO una malla uniforme de 1200 x 1400 integraciones.
+El arreglo de presentación tiene 1200 x 1400 píxeles de clasificación;
+sólo las regiones locales incorporan datos numéricos nuevos.
+
+Parámetros de integración local: dt=0.005; T=400; ventana final [350,400].
+La clase verde denota oscilación/no convergencia a un foco en el tiempo
+analizado. No se presenta como prueba de caos individual por punto.
+
+Archivos:
+  figura8_r60_refinamiento_local.py   script principal
+  figura8_r60_refinar.py             funciones de integración
+  figura8_r60_ultrafina.py           funciones gráficas
+  r60_clases.npy, eje_x0.csv, eje_z0.csv  matriz y ejes de base
+  r60_x2_refinamiento_local.npz      datos integrados de la región positiva
+  fig8_r60_refinamiento_local.png   figura total
+  fig8_r60_x2_zoom.png              detalle de la cuenca negra
+  r60_validacion_DOP853.csv         verificación independiente de 8 puntos
+  resumen_refinamiento.json         metadatos y conteos
+
+Instalación en Windows:
+  py -3 -m pip install numpy numba matplotlib scipy
+
+Abrir figuras y recrear PNG desde los datos calculados:
+  py -3 figura8_r60_refinamiento_local.py --solo-grafica
+
+Repetir integración local:
+  py -3 figura8_r60_refinamiento_local.py
+
+Aumentar densidad dentro de las regiones locales:
+  py -3 figura8_r60_refinamiento_local.py --nx-local 450 --nz-local 650
+
+IMPORTANTE: Deben mantenerse los tres archivos .py juntos en la misma carpeta.

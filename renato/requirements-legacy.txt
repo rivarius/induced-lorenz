@@ -1,0 +1,6 @@
+# Separate environment for original Numba-based basin scripts.
+numpy>=1.26,<2.3
+scipy>=1.12,<2
+matplotlib>=3.8,<4
+pandas>=2.2,<3
+numba>=0.60,<1

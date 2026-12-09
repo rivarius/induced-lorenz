@@ -1,0 +1,1 @@
+Datos refinados para r=65; malla base por simetría exacta y refinamiento local de la cuenca x2.
